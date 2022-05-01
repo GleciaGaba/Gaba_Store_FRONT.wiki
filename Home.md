@@ -20,3 +20,6 @@ Chaque onglette affiche la liste sous forme de fiches de produits disponibles et
 Il est possible d'acheter un de nos produits sans avoir besoin de s'enregistrer, mais sera toujours nécessaire de saisir les cordons pour la livraison et pour le paiement.
 
 Dans le cas des client qui voulant s'enregistrer, il existe les onglets pour faire l'enregistrement et l'authentification dans le site.
+
+
+Benchmark, étude de la concurrence:
