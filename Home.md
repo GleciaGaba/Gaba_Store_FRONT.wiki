@@ -22,10 +22,10 @@ Il est possible d'acheter un de nos produits sans avoir besoin de s'enregistrer,
 Dans le cas des client qui voulant s'enregistrer, il existe les onglets pour faire l'enregistrement et l'authentification dans le site.
 
 
-Benchmark, étude de la concurrence:
+## Benchmark, étude de la concurrence:
 
 
-Lean Canva
+### Lean Canva
 
 Quels sont les principaux problèmes que vous avez à résoudre?
 
@@ -50,7 +50,7 @@ Quels sont les plus coûts ponctuels et récurrents liées à notre modèle d'af
 D'où vient l'argent? Qui paie? 
 
 
-Public, type d'utilisateur, personne:
+## Public, type d'utilisateur, personne:
 
 
 
