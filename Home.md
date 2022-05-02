@@ -23,3 +23,30 @@ Dans le cas des client qui voulant s'enregistrer, il existe les onglets pour fai
 
 
 Benchmark, étude de la concurrence:
+
+
+Lean Canva
+
+Quels sont les principaux problèmes que vous avez à résoudre?
+
+Quelles sont les principales réponses à ces problèmes?
+
+Quelle valeur offrons-nous à nous clients?
+
+En quoi notre réponse est-elle différente? 
+
+Quelles sont les avantages par rapport à vos concurrents?
+
+Qui sont les clients? Early adopters?
+
+Solutions existantes?
+
+Quelles sont les indicateurs à vérifier?
+
+Par quels canaux nos clients sont-ils touchés?
+
+Quels sont les plus coûts ponctuels et récurrents liées à notre modèle d'affaires? 
+
+D'où vient l'argent? Qui paie? 
+
+
