@@ -50,3 +50,7 @@ Quels sont les plus coûts ponctuels et récurrents liées à notre modèle d'af
 D'où vient l'argent? Qui paie? 
 
 
+Public, type d'utilisateur, personne:
+
+
+
