@@ -61,7 +61,7 @@ Retours de produits et perte de marchandise.
 * D'où vient l'argent? Qui paie? 
 Publicité, clients, sponsors, financiers et achats. 
 
-## Public, type d'utilisateur, personne:
+
 
 ### Public, type d'utilisateur, personne:
 * Visiteur/ Prospect : ceux qui cherchent des complément alimentaire et produits des beauté. 
