@@ -64,9 +64,9 @@ Publicité, clients, sponsors, financiers et achats.
 ## Public, type d'utilisateur, personne:
 
 ### Public, type d'utilisateur, personne:
-Visiteur/ Prospect : ceux qui cherchent des complément alimentaire et produits des beauté. 
-Utilisateurs/Client: visiteurs qui on créer leur compte ou qui ont fait un achat on the site.
-Administrateur:ce lui que crée, ajoute, modifie ou efface un produit. 
+* Visiteur/ Prospect : ceux qui cherchent des complément alimentaire et produits des beauté. 
+* Utilisateurs/Client: visiteurs qui on créer leur compte ou qui ont fait un achat on the site.
+* Administrateur:ce lui que crée, ajoute, modifie ou efface un produit. 
 
 
 
