@@ -4,7 +4,7 @@
 # GABA STORE
 
 
-C'est une application de vente en ligne, pour la vente de produits de santé, beauté et bien être, destinations aux femmes sportives.
+C'est une application de vente en ligne, pour la vente de produits de santé, beauté et bien être, destinés aux femmes sportives.
 
 Tout destiné à la santé des femmes qui dépensent beaucoup d'énergie pendant le jour à jour et qui ont besoin de le renouveler.
 
